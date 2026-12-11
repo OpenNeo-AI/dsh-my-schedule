@@ -16,7 +16,7 @@ Repository: <https://github.com/OpenNeo-AI/dsh-my-schedule>
 From GitHub:
 
 ```sh
-dsh plugin add github:OpenNeo-AI/dsh-my-schedule
+dsh plugin add https://github.com/OpenNeo-AI/dsh-my-schedule
 ```
 
 Alternatively, open **Plugins → Add plugin** in DSH and add the repository URL. No npm package is required.
