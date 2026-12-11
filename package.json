@@ -1,0 +1,50 @@
+{
+  "name": "dsh-my-schedule",
+  "version": "1.0.0",
+  "description": "A calendar page in the DeepSeek Harness left sidebar for personal schedule events, with day, week, and month views and an agent tool that records plans mentioned in conversation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "OpenNeo AI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenNeo-AI/dsh-my-schedule.git"
+  },
+  "homepage": "https://github.com/OpenNeo-AI/dsh-my-schedule#readme",
+  "bugs": {
+    "url": "https://github.com/OpenNeo-AI/dsh-my-schedule/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "calendar",
+    "schedule"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

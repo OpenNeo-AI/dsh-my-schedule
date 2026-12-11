@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "My schedule",
+    "description": "Adds a My schedule entry to the left sidebar and the personal calendar page it opens, with day, week, and month views. Create, edit, or delete an event by date and add a time, category, place, or notes; tick All-day event in the panel (or omit both times through the tool) for an all-day event. The agent reads and writes the same events through the my_schedule tool, so meetings, appointments, deadlines, and trips mentioned in conversation can be recorded and are marked as coming from the conversation. Events live in $DSH_HOME/my-schedule/schedule.json; disabling the plugin removes the page and tool but leaves the file untouched.",
+    "detail": "docs/DETAIL.md"
+  }
+}
